@@ -17,3 +17,7 @@ def hello(name:str):
 @app.get("/square/{number}")
 def square(number:int):
     return {"square":number*number}
+
+@app.get("/add/{a}/{b}")
+def add(a:int,b:int):
+    return {"result":a+b}
